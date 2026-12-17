@@ -64,6 +64,10 @@ picture { flex: none; }
 
 .status-plain { margin: 0.75rem 0 1rem; color: var(--muted); font-size: 0.95rem; }
 
+.store-badge { margin: 1rem 0 1.25rem; }
+.store-badge a { display: inline-block; border-radius: 7px; }
+.store-badge img { display: block; width: auto; height: 40px; }
+
 .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
 
 .card {
@@ -94,3 +98,4 @@ footer {
   font-size: 0.9rem;
 }
 footer p { margin: 0 0 0.3rem; }
+footer .credit { font-size: 0.8rem; }
